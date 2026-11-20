@@ -2101,7 +2101,7 @@
                 "NOTES": "Notas CSV",
                 "HOURLY_READINGS": "Lecturas horarias CSV",
                 "DAILY_READINGS": "Lecturas diarias CSV",
-                "HOURLY_WEATHER": "Meteo horaira CSV",
+                "HOURLY_WEATHER": "Meteo horaria CSV",
                 "DAILY_WEATHER": "Meteo diaria CSV",
                 "DOWNLOAD": "Descargar",
                 "WARNING": "Necesitas premium para descargar csv de colmenas."
