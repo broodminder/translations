@@ -676,6 +676,7 @@
         "COLOR": "Farbe",
         "SELECT_APIARY": "Bienenhof auswählen",
         "DESCRIPTION": "Beschreibung",
+        "QUEEN_DATE": "Königinnendatum",
         "ERROR_APIARY": "Bienenhof auswählen",
         "SUCCESS_CREATED": "Bienenstock erstellt",
         "SUCCESS_UPDATED": "Bienenstock aktualisiert",
@@ -987,6 +988,7 @@
         "ADD": "Bienenstock hinzufügen",
         "NAME": "Name des Bienenstocks",
         "CODE": "Bienenstock-Code",
+        "DESCRIPTION": "Beschreibung",
         "APIARY": "Bienenhof",
         "LOCATION_HISTORY": "Geräte-Ortsgeschichte",
         "APIARY_HISTORY": "Bienenhof-Geschichte",
@@ -1076,7 +1078,6 @@
         "BETA"  : "Beta",
         "CLOSE": "Schließen"
     },
-    
     "BEECOUNTED": {
         "TITLE": "BeeCounted.org",
         "LINK": "Bienenstock auf BeeCounted.org anzeigen",
@@ -2066,6 +2067,7 @@
                 "HIVE_TEXT_SUMMARY": "Text",
                 "HIVE_COLONYTRANSITION": "Kolonieübergang",
                 "HIVE_COLONYTRANSITION_CAL": "Kolonieübergangskalender",
+                "HIVE_COLONYTRANSITION_DISP":"Kolonieübergangsanzeige",
                 "BLOOM": "Blüte",
                 "BLOOM_FORECAST": "Blühvorhersage",
                 "GDD":"Wachstumsgradtage"
@@ -2235,7 +2237,8 @@
         "QUEENMINDER":{
             "TITLE":"QueenMinder",
             "COLONY_TRANSITION":"Volksübergang",
-            "COLONY_TRANSITION_CAL":"Volksübergangskalender"
+            "COLONY_TRANSITION_CAL":"Volksübergangskalender",
+            "COLONY_TRANSITION_DISP":"Kolonieübergangsanzeige"
         }
     },
     "F_TOUR": {
@@ -2503,6 +2506,61 @@
         "TERMS": "Nutzungsbedingungen"
     },
     "COLONY_TRANSITION":{
+        "DISPLAY": {
+            "STATUS_IN_PROGRESS": "In Bearbeitung",
+            "FILTER": {
+                "ACTION_NEEDED": "Handlungsbedarf",
+                "IN_PROGRESS": "In Bearbeitung",
+                "ALL": "Alle"
+            },
+            "MESSAGES_VISIBLE": "Hinweise sichtbar",
+            "MESSAGES_HIDDEN": "Hinweise ausgeblendet",
+            "SHOW_TABLE": "Tabelle anzeigen",
+            "HIDE_TABLE": "Tabelle ausblenden",
+            "SHOW_CALENDAR": "Kalender anzeigen",
+            "HIDE_CALENDAR": "Kalender ausblenden",
+            "EMPTY": "Keine Volksübergänge entsprechen diesem Filter",
+            "TODAY": "Heute",
+            "INSPECTION_NUMBER": "Durchsicht {{value}}",
+            "DONE_ON": "Erledigt",
+            "WORKER_EMERGED": "geschlüpft",
+            "REQUIRED_SHORT": "P",
+            "OPTIONAL_SHORT": "O",
+            "REQUIRED_INSPECTION": "Pflichtdurchsicht",
+            "OPTIONAL_INSPECTION": "Optionale Durchsicht",
+            "COLUMN": {
+                "HIVE": "Beute",
+                "START": "Start",
+                "STATUS": "Status",
+                "DAY": "Tag",
+                "TARGET": "Durchsichtsziel",
+                "CAUTION": "Vorsicht",
+                "OPPORTUNITY": "Gelegenheit"
+            },
+            "LEGEND": {
+                "DEVELOPMENT": "Entwicklungszyklus (Q=Königin, W=Arbeiterin)",
+                "INSPECTIONS": "Durchsichten",
+                "INSPECTION_TYPE": "Durchsichtsart",
+                "MESSAGES": "Vorsicht & Gelegenheit",
+                "DONE": "Erledigt",
+                "DUE_NOW": "Jetzt fällig",
+                "SCHEDULED": "Geplant",
+                "MISSED": "Verpasst",
+                "REQUIRED": "Pflicht",
+                "OPTIONAL": "Optional"
+            },
+            "PRINT": {
+                "BUTTON": "Durchsicht drucken",
+                "PRINT": "Drucken",
+                "TITLE": "Durchsichtsformular Bienenstand",
+                "DATE": "Datum",
+                "TODO": "Aufgabenliste",
+                "GENERAL": "Allgemeine Volksdurchsicht",
+                "FORMER": "Frühere Durchsicht",
+                "NOTES": "Ihre Notizen hier",
+                "TAGS": "Tags"
+            }
+        },
         "TITLE":"Volksübergang",
         "QELD":"QELD",
         "QELD_TEXT":"Legedatum des Königinnen-Eies",

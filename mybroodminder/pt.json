@@ -676,6 +676,7 @@
         "COLOR": "Cor",
         "SELECT_APIARY": "Selecionar apiário",
         "DESCRIPTION": "Descrição",
+        "QUEEN_DATE": "Data da rainha",
         "ERROR_APIARY": "É necessário selecionar um apiário",
         "SUCCESS_CREATED": "Colmeia criada",
         "SUCCESS_UPDATED": "Colmeia atualizada",
@@ -987,6 +988,7 @@
         "ADD": "Adicionar Colmeia",
         "NAME": "Nome da Colmeia",
         "CODE": "Código da Colmeia",
+        "DESCRIPTION": "Descrição",
         "APIARY": "Apiário",
         "LOCATION_HISTORY": "Histórico do Dispositivo",
         "APIARY_HISTORY": "Histórico do Apiário",
@@ -1118,7 +1120,8 @@
         "PH": {
             "CHECKBOX": "Pollinator Hub",
             "CHANGED": "Apiário atualizado",
-            "INFO": "Partilha os dados dos teus sensores com a associação Bee Life através do European Union Pollinator Hub para melhorar as políticas de polinizadores, utilizando tecnologia avançada e informações baseadas em dados recolhidos por apicultores.\n\nOs dados partilhados incluem:\n- Todos os dispositivos deste apiário com as suas medições brutas\n- Uma localização aproximada do apiário com base no código postal\n\nOs dados são enviados diariamente para a BeeLife."
+            "INFO": "Partilha os dados dos teus sensores com a associação Bee Life através do European Union Pollinator Hub para melhorar as políticas de polinizadores, utilizando tecnologia avançada e informações baseadas em dados recolhidos por apicultores.\n\nOs dados partilhados incluem:\n- Todos os dispositivos deste apiário com as suas medições brutas\n- Uma localização aproximada do apiário com base no código postal\n\nOs dados são enviados diariamente para a BeeLife.",
+            "EXTERNAL_INFO": "Saiba mais"
         },
         "MELLISPHERA": {
             "CHECKBOX": "Mellisphera (Beta)",
@@ -2064,9 +2067,10 @@
                 "HIVE_TEXT_SUMMARY": "Texto",
                 "HIVE_COLONYTRANSITION": "Transição de Colônia",
                 "HIVE_COLONYTRANSITION_CAL": "Calendário de Transição de Colônia",
+                "HIVE_COLONYTRANSITION_DISP":"Exibição de Transição de Colônia",
                 "BLOOM": "Floração",
                 "BLOOM_FORECAST": "Previsão de Floração",
-                "GDD":"Vekstgraddager"
+                "GDD":"Graus-dia de crescimento"
             }
         },
         "CHART": {
@@ -2233,7 +2237,8 @@
         "QUEENMINDER":{
             "TITLE":"QueenMinder",
             "COLONY_TRANSITION":"Transição da Colónia",
-            "COLONY_TRANSITION_CAL":"Calendário de Transição da Colónia"
+            "COLONY_TRANSITION_CAL":"Calendário de Transição da Colónia",
+            "COLONY_TRANSITION_DISP":"Exibição de Transição de Colônia"
         }
     },
     "F_TOUR": {
@@ -2501,6 +2506,61 @@
         "TERMS": "Termos de Uso"
     },
     "COLONY_TRANSITION":{
+        "DISPLAY": {
+            "STATUS_IN_PROGRESS": "Em curso",
+            "FILTER": {
+                "ACTION_NEEDED": "Ação necessária",
+                "IN_PROGRESS": "Em curso",
+                "ALL": "Todas"
+            },
+            "MESSAGES_VISIBLE": "Mensagens visíveis",
+            "MESSAGES_HIDDEN": "Mensagens ocultas",
+            "SHOW_TABLE": "Mostrar tabela",
+            "HIDE_TABLE": "Ocultar tabela",
+            "SHOW_CALENDAR": "Mostrar calendário",
+            "HIDE_CALENDAR": "Ocultar calendário",
+            "EMPTY": "Nenhuma transição de colónia corresponde a este filtro",
+            "TODAY": "Hoje",
+            "INSPECTION_NUMBER": "Inspeção {{value}}",
+            "DONE_ON": "Feita",
+            "WORKER_EMERGED": "emergida",
+            "REQUIRED_SHORT": "O",
+            "OPTIONAL_SHORT": "F",
+            "REQUIRED_INSPECTION": "Inspeção obrigatória",
+            "OPTIONAL_INSPECTION": "Inspeção facultativa",
+            "COLUMN": {
+                "HIVE": "Colmeia",
+                "START": "Início",
+                "STATUS": "Estado",
+                "DAY": "Dia",
+                "TARGET": "Objetivo da inspeção",
+                "CAUTION": "Cuidado",
+                "OPPORTUNITY": "Oportunidade"
+            },
+            "LEGEND": {
+                "DEVELOPMENT": "Ciclo de desenvolvimento (Q=Rainha, W=Obreira)",
+                "INSPECTIONS": "Inspeções",
+                "INSPECTION_TYPE": "Tipo de inspeção",
+                "MESSAGES": "Cuidado e oportunidade",
+                "DONE": "Feita",
+                "DUE_NOW": "Para fazer agora",
+                "SCHEDULED": "Agendada",
+                "MISSED": "Falhada",
+                "REQUIRED": "Obrigatória",
+                "OPTIONAL": "Facultativa"
+            },
+            "PRINT": {
+                "BUTTON": "Imprimir inspeção",
+                "PRINT": "Imprimir",
+                "TITLE": "Ficha de inspeção do apiário",
+                "DATE": "Data",
+                "TODO": "Lista de tarefas",
+                "GENERAL": "Inspeção geral da colónia",
+                "FORMER": "Inspeção anterior",
+                "NOTES": "As suas notas aqui",
+                "TAGS": "Etiquetas"
+            }
+        },
         "TITLE":"Transição de colónia",
         "QELD":"QELD",
         "QELD_TEXT":"Data de postura do ovo da rainha",

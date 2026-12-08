@@ -676,6 +676,7 @@
         "COLOR": "Color",
         "SELECT_APIARY": "Bijenstal selecteren",
         "DESCRIPTION": "Omschrijving",
+        "QUEEN_DATE": "Datum koningin",
         "ERROR_APIARY": "Je moet een bijenstal selecteren",
         "SUCCESS_CREATED": "Kast aangemaakt",
         "SUCCESS_UPDATED": "Kast geupdate",
@@ -987,6 +988,7 @@
         "ADD": "Bijenkast toevoegen",
         "NAME": "Kastnaam",
         "CODE": "Kastcode",
+        "DESCRIPTION": "Beschrijving",
         "APIARY": "Bijenstal",
         "LOCATION_HISTORY": "Locatiegeschiedenis",
         "APIARY_HISTORY": "Apiary History",
@@ -1118,7 +1120,8 @@
         "PH": {
             "CHECKBOX": "Pollinator Hub",
             "CHANGED": "Bijenstand bijgewerkt",
-            "INFO": "Deel je sensorgegevens met de vereniging Bee Life via de European Union Pollinator Hub om het beleid voor bestuivers te verbeteren met behulp van geavanceerde technologie en datagestuurde inzichten van imkers.\n\nDe gedeelde gegevens omvatten:\n- Alle apparaten in deze bijenstand met hun ruwe metingen\n- Een geschatte locatie van de bijenstand op basis van de postcode\n\nGegevens worden dagelijks naar BeeLife verzonden."
+            "INFO": "Deel je sensorgegevens met de vereniging Bee Life via de European Union Pollinator Hub om het beleid voor bestuivers te verbeteren met behulp van geavanceerde technologie en datagestuurde inzichten van imkers.\n\nDe gedeelde gegevens omvatten:\n- Alle apparaten in deze bijenstand met hun ruwe metingen\n- Een geschatte locatie van de bijenstand op basis van de postcode\n\nGegevens worden dagelijks naar BeeLife verzonden.",
+            "EXTERNAL_INFO": "Meer informatie"
         },
         "MELLISPHERA": {
             "CHECKBOX": "Mellisphera(Beta)",
@@ -2064,6 +2067,7 @@
                 "HIVE_TEXT_SUMMARY": "Tekst",
                 "HIVE_COLONYTRANSITION": "Kolonie Transitie",
                 "HIVE_COLONYTRANSITION_CAL": "Kolonie Transitie Kalender",
+                "HIVE_COLONYTRANSITION_DISP":"Kolonie Transitie Weergave",
                 "BLOOM": "Bloei",
                 "BLOOM_FORECAST": "Bloei Voorspelling",
                 "GDD":"Groeigraaddagen"
@@ -2233,7 +2237,8 @@
         "QUEENMINDER":{
             "TITLE":"QueenMinder",
             "COLONY_TRANSITION":"Kolonie Transitie",
-            "COLONY_TRANSITION_CAL":"Kolonie Transitie Kalender"
+            "COLONY_TRANSITION_CAL":"Kolonie Transitie Kalender",
+            "COLONY_TRANSITION_DISP":"Kolonie Transitie Weergave"
         }
     },
     "F_TOUR": {
@@ -2501,6 +2506,61 @@
         "TERMS": "Gebruiksvoorwaarden"
     },
     "COLONY_TRANSITION":{
+        "DISPLAY": {
+            "STATUS_IN_PROGRESS": "Bezig",
+            "FILTER": {
+                "ACTION_NEEDED": "Actie nodig",
+                "IN_PROGRESS": "Bezig",
+                "ALL": "Alle"
+            },
+            "MESSAGES_VISIBLE": "Berichten zichtbaar",
+            "MESSAGES_HIDDEN": "Berichten verborgen",
+            "SHOW_TABLE": "Tabel tonen",
+            "HIDE_TABLE": "Tabel verbergen",
+            "SHOW_CALENDAR": "Kalender tonen",
+            "HIDE_CALENDAR": "Kalender verbergen",
+            "EMPTY": "Geen kolonie-overgangen voldoen aan dit filter",
+            "TODAY": "Vandaag",
+            "INSPECTION_NUMBER": "Inspectie {{value}}",
+            "DONE_ON": "Gedaan",
+            "WORKER_EMERGED": "uitgelopen",
+            "REQUIRED_SHORT": "V",
+            "OPTIONAL_SHORT": "O",
+            "REQUIRED_INSPECTION": "Verplichte inspectie",
+            "OPTIONAL_INSPECTION": "Optionele inspectie",
+            "COLUMN": {
+                "HIVE": "Kast",
+                "START": "Start",
+                "STATUS": "Status",
+                "DAY": "Dag",
+                "TARGET": "Inspectiedoel",
+                "CAUTION": "Let op",
+                "OPPORTUNITY": "Kans"
+            },
+            "LEGEND": {
+                "DEVELOPMENT": "Ontwikkelingscyclus (Q=Koningin, W=Werkster)",
+                "INSPECTIONS": "Inspecties",
+                "INSPECTION_TYPE": "Inspectietype",
+                "MESSAGES": "Let op & kans",
+                "DONE": "Gedaan",
+                "DUE_NOW": "Nu te doen",
+                "SCHEDULED": "Gepland",
+                "MISSED": "Gemist",
+                "REQUIRED": "Verplicht",
+                "OPTIONAL": "Optioneel"
+            },
+            "PRINT": {
+                "BUTTON": "Inspectie afdrukken",
+                "PRINT": "Afdrukken",
+                "TITLE": "Inspectieformulier bijenstand",
+                "DATE": "Datum",
+                "TODO": "Takenlijst",
+                "GENERAL": "Algemene kolonie-inspectie",
+                "FORMER": "Vorige inspectie",
+                "NOTES": "Uw notities hier",
+                "TAGS": "Tags"
+            }
+        },
         "TITLE":"Kolonie-overgang",
         "QELD":"QELD",
         "QELD_TEXT":"Legdatum van koninginnenei",

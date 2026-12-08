@@ -676,6 +676,7 @@
         "COLOR": "Colore",
         "SELECT_APIARY": "Seleziona apiario",
         "DESCRIPTION": "Descrizione",
+        "QUEEN_DATE": "Data della regina",
         "ERROR_APIARY": "Devi selezionare un apiario",
         "SUCCESS_CREATED": "Alveare creato",
         "SUCCESS_UPDATED": "Alveare aggiornato",
@@ -987,6 +988,7 @@
         "ADD": "Aggiungi Arnia",
         "NAME": "Nome dell'Arnia",
         "CODE": "Codice Apiario",
+        "DESCRIPTION": "Descrizione",
         "APIARY": "Apiario",
         "LOCATION_HISTORY": "Cronologia dispositivi",
         "APIARY_HISTORY": "Cronologia Apiari",
@@ -2065,6 +2067,7 @@
                 "HIVE_TEXT_SUMMARY": "Testo",
                 "HIVE_COLONYTRANSITION": "Transizione del Calabrone",
                 "HIVE_COLONYTRANSITION_CAL": "Calendario della Transizione del Calabrone",
+                "HIVE_COLONYTRANSITION_DISP":"Visualizzazione della Transizione della Colonia",
                 "BLOOM": "Fioritura",
                 "BLOOM_FORECAST": "Previsioni Fioritura",
                 "GDD":"Gradi Giorno di Crescita"
@@ -2234,7 +2237,8 @@
         "QUEENMINDER":{
             "TITLE":"QueenMinder",
             "COLONY_TRANSITION":"Transizione della Colonia",
-            "COLONY_TRANSITION_CAL":"Calendario di Transizione della Colonia"
+            "COLONY_TRANSITION_CAL":"Calendario di Transizione della Colonia",
+            "COLONY_TRANSITION_DISP":"Visualizzazione della Transizione della Colonia"
         }
     },
     "F_TOUR": {
@@ -2502,6 +2506,61 @@
         "TERMS": "Termini di utilizzo"
     },
     "COLONY_TRANSITION":{
+        "DISPLAY": {
+            "STATUS_IN_PROGRESS": "In corso",
+            "FILTER": {
+                "ACTION_NEEDED": "Azione necessaria",
+                "IN_PROGRESS": "In corso",
+                "ALL": "Tutte"
+            },
+            "MESSAGES_VISIBLE": "Messaggi visibili",
+            "MESSAGES_HIDDEN": "Messaggi nascosti",
+            "SHOW_TABLE": "Mostra tabella",
+            "HIDE_TABLE": "Nascondi tabella",
+            "SHOW_CALENDAR": "Mostra calendario",
+            "HIDE_CALENDAR": "Nascondi calendario",
+            "EMPTY": "Nessuna transizione della colonia corrisponde a questo filtro",
+            "TODAY": "Oggi",
+            "INSPECTION_NUMBER": "Ispezione {{value}}",
+            "DONE_ON": "Fatta",
+            "WORKER_EMERGED": "sfarfallata",
+            "REQUIRED_SHORT": "O",
+            "OPTIONAL_SHORT": "F",
+            "REQUIRED_INSPECTION": "Ispezione obbligatoria",
+            "OPTIONAL_INSPECTION": "Ispezione facoltativa",
+            "COLUMN": {
+                "HIVE": "Arnia",
+                "START": "Inizio",
+                "STATUS": "Stato",
+                "DAY": "Giorno",
+                "TARGET": "Obiettivo dell'ispezione",
+                "CAUTION": "Attenzione",
+                "OPPORTUNITY": "Opportunità"
+            },
+            "LEGEND": {
+                "DEVELOPMENT": "Ciclo di sviluppo (Q=Regina, W=Operaia)",
+                "INSPECTIONS": "Ispezioni",
+                "INSPECTION_TYPE": "Tipo di ispezione",
+                "MESSAGES": "Attenzione e opportunità",
+                "DONE": "Fatta",
+                "DUE_NOW": "Da fare ora",
+                "SCHEDULED": "Programmata",
+                "MISSED": "Mancata",
+                "REQUIRED": "Obbligatoria",
+                "OPTIONAL": "Facoltativa"
+            },
+            "PRINT": {
+                "BUTTON": "Stampa ispezione",
+                "PRINT": "Stampa",
+                "TITLE": "Modulo di ispezione dell'apiario",
+                "DATE": "Data",
+                "TODO": "Elenco attività",
+                "GENERAL": "Ispezione generale della colonia",
+                "FORMER": "Ispezione precedente",
+                "NOTES": "Le tue note qui",
+                "TAGS": "Tag"
+            }
+        },
         "TITLE":"Transizione della colonia",
         "QELD":"QELD",
         "QELD_TEXT":"Data di deposizione dell'uovo della regina",
@@ -2530,7 +2589,7 @@
         "DELETE":{
             "TITLE:":"Elimina transizione della colonia",
             "MESSAGE":"Vuoi eliminare questo ciclo?",
-            "YES":"Sì"
+            "CONFIRM":"Sì"
         },
         "INSPECTION_DIALOG":{
             "TITLE":"Ispezione per transizione della colonia",

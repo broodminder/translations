@@ -676,6 +676,7 @@
         "COLOR": "Farge",
         "SELECT_APIARY": "Velg bihage",
         "DESCRIPTION": "Beskrivelse",
+        "QUEEN_DATE": "Dronningdato",
         "ERROR_APIARY": "Må velge bihage",
         "SUCCESS_CREATED": "Kube opprettet",
         "SUCCESS_UPDATED": "Kube oppdatert",
@@ -987,6 +988,7 @@
         "ADD": "Legg til kube",
         "NAME": "Kubenavn",
         "CODE": "Kode for kube",
+        "DESCRIPTION": "Beskrivelse",
         "APIARY": "Bigård",
         "LOCATION_HISTORY": "Enhets historikk",
         "APIARY_HISTORY": "Bigårdhistorikk",
@@ -1118,7 +1120,8 @@
         "PH": {
             "CHECKBOX": "Pollinator Hub",
             "CHANGED": "Biestand oppdatert",
-            "INFO": "Del sensordataene dine med Bee Life-foreningen gjennom European Union Pollinator Hub for å forbedre pollinatorpolitikken ved å bruke avansert teknologi og datadrevne innsikter fra birøktere.\n\nDelte data inkluderer:\n- Alle enheter i denne bigården med deres rå målinger\n- En omtrentlig plassering av bigården basert på postnummer\n\nData sendes daglig til BeeLife."
+            "INFO": "Del sensordataene dine med Bee Life-foreningen gjennom European Union Pollinator Hub for å forbedre pollinatorpolitikken ved å bruke avansert teknologi og datadrevne innsikter fra birøktere.\n\nDelte data inkluderer:\n- Alle enheter i denne bigården med deres rå målinger\n- En omtrentlig plassering av bigården basert på postnummer\n\nData sendes daglig til BeeLife.",
+            "EXTERNAL_INFO": "Les mer"
         },
         "MELLISPHERA": {
             "CHECKBOX": "Mellisphera (Beta)",
@@ -2064,6 +2067,7 @@
                 "HIVE_TEXT_SUMMARY": "Tekst",
                 "HIVE_COLONYTRANSITION": "Koloni Overgang",
                 "HIVE_COLONYTRANSITION_CAL": "Koloni Overgang Kalender",
+                "HIVE_COLONYTRANSITION_DISP":"Koloni Overgang Visning",
                 "BLOOM": "Blomst",
                 "BLOOM_FORECAST": "Blomsterprognose",
                 "GDD":"Vekstgraddager"
@@ -2233,7 +2237,8 @@
         "QUEENMINDER":{
             "TITLE":"QueenMinder",
             "COLONY_TRANSITION":"Koloniovergang",
-            "COLONY_TRANSITION_CAL":"Koloniovergangskalender"
+            "COLONY_TRANSITION_CAL":"Koloniovergangskalender",
+            "COLONY_TRANSITION_DISP":"Koloni Overgang Visning"
         }
     },
     "F_TOUR": {
@@ -2501,6 +2506,61 @@
         "TERMS": "Bruksvilkår"
     },
     "COLONY_TRANSITION":{
+        "DISPLAY": {
+            "STATUS_IN_PROGRESS": "Pågår",
+            "FILTER": {
+                "ACTION_NEEDED": "Handling nødvendig",
+                "IN_PROGRESS": "Pågår",
+                "ALL": "Alle"
+            },
+            "MESSAGES_VISIBLE": "Meldinger synlige",
+            "MESSAGES_HIDDEN": "Meldinger skjult",
+            "SHOW_TABLE": "Vis tabell",
+            "HIDE_TABLE": "Skjul tabell",
+            "SHOW_CALENDAR": "Vis kalender",
+            "HIDE_CALENDAR": "Skjul kalender",
+            "EMPTY": "Ingen koloniovergang samsvarer med dette filteret",
+            "TODAY": "I dag",
+            "INSPECTION_NUMBER": "Inspeksjon {{value}}",
+            "DONE_ON": "Utført",
+            "WORKER_EMERGED": "klekket",
+            "REQUIRED_SHORT": "P",
+            "OPTIONAL_SHORT": "V",
+            "REQUIRED_INSPECTION": "Påkrevd inspeksjon",
+            "OPTIONAL_INSPECTION": "Valgfri inspeksjon",
+            "COLUMN": {
+                "HIVE": "Kube",
+                "START": "Start",
+                "STATUS": "Status",
+                "DAY": "Dag",
+                "TARGET": "Inspeksjonsmål",
+                "CAUTION": "Forsiktig",
+                "OPPORTUNITY": "Mulighet"
+            },
+            "LEGEND": {
+                "DEVELOPMENT": "Utviklingssyklus (Q=Dronning, W=Arbeider)",
+                "INSPECTIONS": "Inspeksjoner",
+                "INSPECTION_TYPE": "Inspeksjonstype",
+                "MESSAGES": "Forsiktighet og mulighet",
+                "DONE": "Utført",
+                "DUE_NOW": "Forfaller nå",
+                "SCHEDULED": "Planlagt",
+                "MISSED": "Gått glipp av",
+                "REQUIRED": "Påkrevd",
+                "OPTIONAL": "Valgfri"
+            },
+            "PRINT": {
+                "BUTTON": "Skriv ut inspeksjon",
+                "PRINT": "Skriv ut",
+                "TITLE": "Inspeksjonsskjema for bigård",
+                "DATE": "Dato",
+                "TODO": "Gjøremålsliste",
+                "GENERAL": "Generell koloniinspeksjon",
+                "FORMER": "Forrige inspeksjon",
+                "NOTES": "Dine notater her",
+                "TAGS": "Tagger"
+            }
+        },
         "TITLE":"Koloniovergang",
         "QELD":"QELD",
         "QELD_TEXT":"Dronningens egglegningsdato",

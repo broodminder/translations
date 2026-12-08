@@ -676,6 +676,7 @@
         "COLOR": "Color",
         "SELECT_APIARY": "Seleccionar colmenar",
         "DESCRIPTION": "Descripción",
+        "QUEEN_DATE": "Fecha de la reina",
         "ERROR_APIARY": "Debes seleccionar un colmenar",
         "SUCCESS_CREATED": "Colmena creada",
         "SUCCESS_UPDATED": "Colmena actualizada",
@@ -987,6 +988,7 @@
         "ADD": "Añadir colmena",
         "NAME": "Nombre de la colmena",
         "CODE": "Codigo de la colmena",
+        "DESCRIPTION": "Descripción",
         "APIARY": "Colmenar",
         "LOCATION_HISTORY": "Historial de sensores",
         "APIARY_HISTORY": "Historial de colmenares",
@@ -1118,7 +1120,8 @@
         "PH": {
             "CHECKBOX": "Pollinator Hub",
             "CHANGED": "Colmenar actualizado",
-            "INFO": "Comparte los datos de tus sensores con el EU Pollinator Hub para apoyar políticas basadas en la ciencia mediante datos de los apicultores.\n\nLos datos compartidos incluyen:\n- Todas las mediciones de los dispositivos de este colmenar\n- Ubicación aproximada (código postal)\n\nLos datos se envían diariamente al Centro de Polinizadores de la UE."      
+            "INFO": "Comparte los datos de tus sensores con el EU Pollinator Hub para apoyar políticas basadas en la ciencia mediante datos de los apicultores.\n\nLos datos compartidos incluyen:\n- Todas las mediciones de los dispositivos de este colmenar\n- Ubicación aproximada (código postal)\n\nLos datos se envían diariamente al Centro de Polinizadores de la UE.",
+            "EXTERNAL_INFO": "Más información"
         },
         "MELLISPHERA": {
             "CHECKBOX": "Mellisphera(Beta)",
@@ -1290,7 +1293,6 @@
                 "CONFIRM": "Realizar pago"
             }
         },
-
         "PAY": {
             "TITLE": "Información del pago",
             "RENEW_DISCLAIMER": "Suscripción con renovación automática. Se cobrarán {{amount}} {{frequency}}.",
@@ -1654,7 +1656,8 @@
             },
             "PHENO_FORECAST": {
                 "FILTER_DAILY": "Etapas fenológicas"
-            },"GDD":{
+            },
+            "GDD":{
                 "TITLE":"Grados Día de Crecimiento",
                 "YAXIS":"GDD ({{label}}·días)",
                 "FILTER_DAILY":"GDD diarios",
@@ -2064,6 +2067,7 @@
                 "HIVE_TEXT_SUMMARY": "Texto",
                 "HIVE_COLONYTRANSITION": "Colonia en Transición",
                 "HIVE_COLONYTRANSITION_CAL": "Calendario de transición de la colonia",
+                "HIVE_COLONYTRANSITION_DISP":"Vista de transición de la colonia",
                 "BLOOM": "Calendario de Plantas",
                 "BLOOM_FORECAST": "Bloom Forecast",
                 "GDD":"Grados Día de Crecimiento"
@@ -2233,7 +2237,8 @@
         "QUEENMINDER":{
             "TITLE":"QueenMinder",
             "COLONY_TRANSITION":"Transición de Colonia",
-            "COLONY_TRANSITION_CAL":"Calendario de Transición de Colonia"
+            "COLONY_TRANSITION_CAL":"Calendario de Transición de Colonia",
+            "COLONY_TRANSITION_DISP":"Vista de transición de la colonia"
         }
     },
     "F_TOUR": {
@@ -2501,6 +2506,61 @@
         "TERMS": "Términos de uso"
     },
     "COLONY_TRANSITION":{
+        "DISPLAY": {
+            "STATUS_IN_PROGRESS": "En curso",
+            "FILTER": {
+                "ACTION_NEEDED": "Acción necesaria",
+                "IN_PROGRESS": "En curso",
+                "ALL": "Todas"
+            },
+            "MESSAGES_VISIBLE": "Mensajes visibles",
+            "MESSAGES_HIDDEN": "Mensajes ocultos",
+            "SHOW_TABLE": "Mostrar tabla",
+            "HIDE_TABLE": "Ocultar tabla",
+            "SHOW_CALENDAR": "Mostrar calendario",
+            "HIDE_CALENDAR": "Ocultar calendario",
+            "EMPTY": "Ninguna transición de colonia coincide con este filtro",
+            "TODAY": "Hoy",
+            "INSPECTION_NUMBER": "Inspección {{value}}",
+            "DONE_ON": "Hecha",
+            "WORKER_EMERGED": "emergida",
+            "REQUIRED_SHORT": "R",
+            "OPTIONAL_SHORT": "O",
+            "REQUIRED_INSPECTION": "Inspección requerida",
+            "OPTIONAL_INSPECTION": "Inspección opcional",
+            "COLUMN": {
+                "HIVE": "Colmena",
+                "START": "Inicio",
+                "STATUS": "Estado",
+                "DAY": "Día",
+                "TARGET": "Objetivo de inspección",
+                "CAUTION": "Precaución",
+                "OPPORTUNITY": "Oportunidad"
+            },
+            "LEGEND": {
+                "DEVELOPMENT": "Ciclo de desarrollo (Q=Reina, W=Obrera)",
+                "INSPECTIONS": "Inspecciones",
+                "INSPECTION_TYPE": "Tipo de inspección",
+                "MESSAGES": "Precaución y oportunidad",
+                "DONE": "Hecha",
+                "DUE_NOW": "Pendiente ahora",
+                "SCHEDULED": "Programada",
+                "MISSED": "Perdida",
+                "REQUIRED": "Requerida",
+                "OPTIONAL": "Opcional"
+            },
+            "PRINT": {
+                "BUTTON": "Imprimir inspección",
+                "PRINT": "Imprimir",
+                "TITLE": "Formulario de inspección del apiario",
+                "DATE": "Fecha",
+                "TODO": "Lista de tareas",
+                "GENERAL": "Inspección general de la colonia",
+                "FORMER": "Inspección anterior",
+                "NOTES": "Sus notas aquí",
+                "TAGS": "Etiquetas"
+            }
+        },
         "TITLE":"Transición de colonia",
         "QELD":"QELD",
         "QELD_TEXT":"Fecha de puesta del huevo de reina",

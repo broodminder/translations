@@ -676,6 +676,7 @@
         "COLOR": "Couleur",
         "SELECT_APIARY": "Choisir un rucher",
         "DESCRIPTION": "Description",
+        "QUEEN_DATE": "Date de la reine",
         "ERROR_APIARY": "Vous devez choisir un rucher",
         "SUCCESS_CREATED": "Ruche créée",
         "SUCCESS_UPDATED": "Ruche modifée",
@@ -987,6 +988,7 @@
         "ADD": "Ajouter une ruche",
         "NAME": "Nom de la ruche",
         "CODE": "Code de la ruche",
+        "DESCRIPTION": "Description",
         "APIARY": "Rucher",
         "LOCATION_HISTORY": "Historique capteurs",
         "APIARY_HISTORY": "Historique ruchers",
@@ -1118,7 +1120,8 @@
         "PH": {
             "CHECKBOX": "Pollinator Hub",
             "CHANGED": "Rucher actualisé",
-            "INFO": "Partagez les données de vos capteurs avec EU Pollinator Hub pour soutenir des politiques fondées sur la science grâce aux données des apiculteurs.\n\nLes données partagées incluent :\n- Toutes les mesures des appareils de ce rucher\n- Localisation approximative (code postal)\n\nLes données sont envoyées chaque jour au Centre européen des pollinisateurs.",            "EXTERNAL_INFO": "Learn more"
+            "INFO": "Partagez les données de vos capteurs avec EU Pollinator Hub pour soutenir des politiques fondées sur la science grâce aux données des apiculteurs.\n\nLes données partagées incluent :\n- Toutes les mesures des appareils de ce rucher\n- Localisation approximative (code postal)\n\nLes données sont envoyées chaque jour au Centre européen des pollinisateurs.",
+            "EXTERNAL_INFO": "En savoir plus"
         },
         "MELLISPHERA": {
             "CHECKBOX": "Mellisphera (Beta)",
@@ -2064,6 +2067,7 @@
                 "HIVE_TEXT_SUMMARY": "Texte",
                 "HIVE_COLONYTRANSITION": "Colonie en Transition",
                 "HIVE_COLONYTRANSITION_CAL": "Calendrier de transition de la colonie",
+                "HIVE_COLONYTRANSITION_DISP":"Affichage de transition de la colonie",
                 "BLOOM": "Calendrier des Plantes",
                 "BLOOM_FORECAST": "Prévision de Floraison",
                 "GDD":"Degrés-jours de croissance"
@@ -2233,7 +2237,8 @@
         "QUEENMINDER":{
             "TITLE":"QueenMinder",
             "COLONY_TRANSITION":"Transition de Colonie",
-            "COLONY_TRANSITION_CAL":"Calendrier de Transition de Colonie"
+            "COLONY_TRANSITION_CAL":"Calendrier de Transition de Colonie",
+            "COLONY_TRANSITION_DISP":"Affichage de transition de la colonie"
         }
     },
     "F_TOUR": {
@@ -2501,6 +2506,61 @@
         "TERMS": "Conditions d'utilisation"
     },
     "COLONY_TRANSITION":{
+        "DISPLAY": {
+            "STATUS_IN_PROGRESS": "En cours",
+            "FILTER": {
+                "ACTION_NEEDED": "Action requise",
+                "IN_PROGRESS": "En cours",
+                "ALL": "Toutes"
+            },
+            "MESSAGES_VISIBLE": "Messages visibles",
+            "MESSAGES_HIDDEN": "Messages masqués",
+            "SHOW_TABLE": "Afficher le tableau",
+            "HIDE_TABLE": "Masquer le tableau",
+            "SHOW_CALENDAR": "Afficher le calendrier",
+            "HIDE_CALENDAR": "Masquer le calendrier",
+            "EMPTY": "Aucune transition de colonie ne correspond à ce filtre",
+            "TODAY": "Aujourd'hui",
+            "INSPECTION_NUMBER": "Inspection {{value}}",
+            "DONE_ON": "Faite",
+            "WORKER_EMERGED": "émergée",
+            "REQUIRED_SHORT": "O",
+            "OPTIONAL_SHORT": "F",
+            "REQUIRED_INSPECTION": "Inspection obligatoire",
+            "OPTIONAL_INSPECTION": "Inspection facultative",
+            "COLUMN": {
+                "HIVE": "Ruche",
+                "START": "Début",
+                "STATUS": "Statut",
+                "DAY": "Jour",
+                "TARGET": "Objectif d'inspection",
+                "CAUTION": "Attention",
+                "OPPORTUNITY": "Opportunité"
+            },
+            "LEGEND": {
+                "DEVELOPMENT": "Cycle de développement (Q=Reine, W=Ouvrière)",
+                "INSPECTIONS": "Inspections",
+                "INSPECTION_TYPE": "Type d'inspection",
+                "MESSAGES": "Attention et opportunité",
+                "DONE": "Faite",
+                "DUE_NOW": "À faire maintenant",
+                "SCHEDULED": "Planifiée",
+                "MISSED": "Manquée",
+                "REQUIRED": "Obligatoire",
+                "OPTIONAL": "Facultative"
+            },
+            "PRINT": {
+                "BUTTON": "Imprimer l'inspection",
+                "PRINT": "Imprimer",
+                "TITLE": "Fiche d'inspection du rucher",
+                "DATE": "Date",
+                "TODO": "Liste des tâches",
+                "GENERAL": "Inspection générale de la colonie",
+                "FORMER": "Inspection précédente",
+                "NOTES": "Vos notes ici",
+                "TAGS": "Tags"
+            }
+        },
         "TITLE":"Transition de colonie",
         "QELD":"QELD",
         "QELD_TEXT":"Date de ponte de l'œuf de reine",

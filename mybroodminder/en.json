@@ -676,6 +676,7 @@
         "COLOR":"Color",
         "SELECT_APIARY": "Select apiary",
         "DESCRIPTION": "Description",
+        "QUEEN_DATE": "Queen date",
         "ERROR_APIARY": "Must select apiary",
         "SUCCESS_CREATED": "Hive created",
         "SUCCESS_UPDATED": "Hive updated",
@@ -987,6 +988,7 @@
         "ADD": "Add Hive",
         "NAME": "Hive Name",
         "CODE": "Hive Code",
+        "DESCRIPTION": "Description",
         "APIARY": "Apiary",
         "LOCATION_HISTORY": "Device History",
         "APIARY_HISTORY": "Apiary History",
@@ -1118,7 +1120,8 @@
         "PH": {
             "CHECKBOX": "Pollinator Hub",
             "CHANGED": "Apiary updated",
-            "INFO": "Share your sensor data with the EU Pollinator Hub to support science-based pollinator policies using data from beekeepers.\n\nShared data includes:\n- All device measurements from this apiary\n- Approximate location (postal code)\n\nData is sent daily to the EU Pollinator Hub.",            "EXTERNAL_INFO":"Learn more"
+            "INFO": "Share your sensor data with the EU Pollinator Hub to support science-based pollinator policies using data from beekeepers.\n\nShared data includes:\n- All device measurements from this apiary\n- Approximate location (postal code)\n\nData is sent daily to the EU Pollinator Hub.",
+            "EXTERNAL_INFO": "Learn more"
         },
         "MELLISPHERA": {
             "CHECKBOX": "Mellisphera(Beta)",
@@ -2064,6 +2067,7 @@
                 "HIVE_TEXT_SUMMARY":"Text",
                 "HIVE_COLONYTRANSITION":"Colony Transition",
                 "HIVE_COLONYTRANSITION_CAL":"Colony Transition Calendar",
+                "HIVE_COLONYTRANSITION_DISP":"Colony Transition Display",
                 "BLOOM":"Plant timeline",
                 "BLOOM_FORECAST":"Bloom Forecast",
                 "GDD":"Growing Degree Days"
@@ -2233,7 +2237,8 @@
         "QUEENMINDER":{
             "TITLE":"QueenMinder",
             "COLONY_TRANSITION":"Colony Transition",
-            "COLONY_TRANSITION_CAL":"Colony Transition Calendar"
+            "COLONY_TRANSITION_CAL":"Colony Transition Calendar",
+            "COLONY_TRANSITION_DISP":"Colony Transition Display"
         }
     },
     "F_TOUR":{
@@ -2501,6 +2506,61 @@
         "TERMS":"Terms of Use"
     },
     "COLONY_TRANSITION":{
+        "DISPLAY": {
+            "STATUS_IN_PROGRESS": "In Progress",
+            "FILTER": {
+                "ACTION_NEEDED": "Action needed",
+                "IN_PROGRESS": "In Progress",
+                "ALL": "All"
+            },
+            "MESSAGES_VISIBLE": "Messages visible",
+            "MESSAGES_HIDDEN": "Messages hidden",
+            "SHOW_TABLE": "Show table",
+            "HIDE_TABLE": "Hide table",
+            "SHOW_CALENDAR": "Show calendar",
+            "HIDE_CALENDAR": "Hide calendar",
+            "EMPTY": "No colony transitions match this filter",
+            "TODAY": "Today",
+            "INSPECTION_NUMBER": "Inspection {{value}}",
+            "DONE_ON": "Done",
+            "WORKER_EMERGED": "emerged",
+            "REQUIRED_SHORT": "R",
+            "OPTIONAL_SHORT": "O",
+            "REQUIRED_INSPECTION": "Required inspection",
+            "OPTIONAL_INSPECTION": "Optional inspection",
+            "COLUMN": {
+                "HIVE": "Hive",
+                "START": "Start",
+                "STATUS": "Status",
+                "DAY": "Day",
+                "TARGET": "Inspection target",
+                "CAUTION": "Caution",
+                "OPPORTUNITY": "Opportunity"
+            },
+            "LEGEND": {
+                "DEVELOPMENT": "Development cycle (Q=Queen, W=Worker)",
+                "INSPECTIONS": "Inspections",
+                "INSPECTION_TYPE": "Inspection type",
+                "MESSAGES": "Caution & opportunity",
+                "DONE": "Done",
+                "DUE_NOW": "Due now",
+                "SCHEDULED": "Scheduled",
+                "MISSED": "Missed",
+                "REQUIRED": "Required",
+                "OPTIONAL": "Optional"
+            },
+            "PRINT": {
+                "BUTTON": "Print inspection",
+                "PRINT": "Print",
+                "TITLE": "Apiary Inspection Form",
+                "DATE": "Date",
+                "TODO": "To do list",
+                "GENERAL": "General colony inspection",
+                "FORMER": "Former inspection",
+                "NOTES": "Your notes here",
+                "TAGS": "Tags"
+            }
+        },
         "TITLE":"Colony Transition",
         "QELD":"QELD",
         "QELD_TEXT":"Queen egg lay date",
@@ -2604,6 +2664,7 @@
             "RESTART":"Cycle Restart"
         },
         "CAL":{
+            "TITLE":"Colony Transition Calendar",
             "LEGEND_NEWQUEEN":"New queen lifecycle legend",
             "LEGEND_ACTION":"Recommended action legend",
             "TOOLTIP":{

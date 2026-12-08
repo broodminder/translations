@@ -676,6 +676,7 @@
         "COLOR": "色",
         "SELECT_APIARY": "養蜂場を選択",
         "DESCRIPTION": "説明",
+        "QUEEN_DATE": "女王蜂の日付",
         "ERROR_APIARY": "養蜂場を選択する必要があります",
         "SUCCESS_CREATED": "巣が作成されました",
         "SUCCESS_UPDATED": "巣が更新されました",
@@ -987,6 +988,7 @@
         "ADD": "ハイブを追加",
         "NAME": "ハイブ名",
         "CODE": "ハイブコード",
+        "DESCRIPTION": "説明",
         "APIARY": "養蜂場",
         "LOCATION_HISTORY": "デバイスの履歴",
         "APIARY_HISTORY": "養蜂場の履歴",
@@ -2065,6 +2067,7 @@
                 "HIVE_TEXT_SUMMARY": "テキスト",
                 "HIVE_COLONYTRANSITION": "コロニーの移行",
                 "HIVE_COLONYTRANSITION_CAL": "コロニーの移行カレンダー",
+                "HIVE_COLONYTRANSITION_DISP":"コロニー移行表示",
                 "BLOOM": "花開き",
                 "BLOOM_FORECAST": "花開きの予測",
                 "GDD":"生育度日"
@@ -2234,7 +2237,8 @@
         "QUEENMINDER":{
             "TITLE":"QueenMinder",
             "COLONY_TRANSITION":"コロニー遷移",
-            "COLONY_TRANSITION_CAL":"コロニー遷移カレンダー"
+            "COLONY_TRANSITION_CAL":"コロニー遷移カレンダー",
+            "COLONY_TRANSITION_DISP":"コロニー移行表示"
         }
     },
     "F_TOUR": {
@@ -2502,6 +2506,61 @@
         "TERMS": "利用規約"
     },
     "COLONY_TRANSITION":{
+        "DISPLAY": {
+            "STATUS_IN_PROGRESS": "進行中",
+            "FILTER": {
+                "ACTION_NEEDED": "要対応",
+                "IN_PROGRESS": "進行中",
+                "ALL": "すべて"
+            },
+            "MESSAGES_VISIBLE": "メッセージ表示",
+            "MESSAGES_HIDDEN": "メッセージ非表示",
+            "SHOW_TABLE": "表を表示",
+            "HIDE_TABLE": "表を非表示",
+            "SHOW_CALENDAR": "カレンダーを表示",
+            "HIDE_CALENDAR": "カレンダーを非表示",
+            "EMPTY": "このフィルターに一致するコロニー移行はありません",
+            "TODAY": "今日",
+            "INSPECTION_NUMBER": "検査 {{value}}",
+            "DONE_ON": "完了",
+            "WORKER_EMERGED": "羽化",
+            "REQUIRED_SHORT": "必",
+            "OPTIONAL_SHORT": "任",
+            "REQUIRED_INSPECTION": "必須の検査",
+            "OPTIONAL_INSPECTION": "任意の検査",
+            "COLUMN": {
+                "HIVE": "巣箱",
+                "START": "開始",
+                "STATUS": "ステータス",
+                "DAY": "日",
+                "TARGET": "検査目標",
+                "CAUTION": "注意",
+                "OPPORTUNITY": "機会"
+            },
+            "LEGEND": {
+                "DEVELOPMENT": "発育サイクル (Q=女王蜂, W=働き蜂)",
+                "INSPECTIONS": "検査",
+                "INSPECTION_TYPE": "検査の種類",
+                "MESSAGES": "注意と機会",
+                "DONE": "完了",
+                "DUE_NOW": "今が期限",
+                "SCHEDULED": "予定",
+                "MISSED": "見逃し",
+                "REQUIRED": "必須",
+                "OPTIONAL": "任意"
+            },
+            "PRINT": {
+                "BUTTON": "検査を印刷",
+                "PRINT": "印刷",
+                "TITLE": "養蜂場検査フォーム",
+                "DATE": "日付",
+                "TODO": "やることリスト",
+                "GENERAL": "コロニーの一般検査",
+                "FORMER": "前回の検査",
+                "NOTES": "ここにメモを記入",
+                "TAGS": "タグ"
+            }
+        },
         "TITLE":"コロニー移行",
         "QELD":"QELD",
         "QELD_TEXT":"女王蜂の卵の産卵日",
