@@ -729,6 +729,15 @@
 	<data name="DEVICEDETAIL_TROUBLESHOOTING_CALIBRATE">
 		<value>Waage kalibrieren</value>
 	</data>
+	<data name="DEVICEDETAIL_FIRMWARE_FILEUPLOAD">
+		<value>Firmware-Datei hochladen</value>
+	</data>
+	<data name="FIRMWARE_FILEUPLOAD_WARNING">
+		<value>Das Hochladen von Firmware ist eine erweiterte Funktion. Änderungen hier wirken sich darauf aus, wie Ihr Gerät funktioniert. Nur auf Anweisung des Supports durchführen. Mit Vorsicht fortfahren.</value>
+	</data>
+	<data name="FIRMWARE_FILEUPLOAD_WARNING_TITLE">
+		<value>Warnung</value>
+	</data>
 	<data name="DEVICEDETAIL_UPLOAD_ERROR">
 		<value>Gerät offline, nicht hochgeladen</value>
 	</data>
@@ -3668,6 +3677,12 @@
 	</data>
 	<data name="BTVWIFI_CONNECTION_FAILED_RECON">
 		<value>WLAN-Verbindung fehlgeschlagen, Verbindung zu BeeTV wird wiederhergestellt</value>
+	</data>
+	<data name="BTVDETAIL_VPN_TITLE">
+		<value>VPN erkannt</value>
+	</data>
+	<data name="BTVDETAIL_VPN_MESSAGE">
+		<value>Auf diesem Telefon ist ein VPN aktiv, das die Verbindung zu BeeTV blockiert. Pausieren Sie Ihr VPN oder nehmen Sie diese App davon aus (oft „Split Tunneling“ genannt) und versuchen Sie es erneut.</value>
 	</data>
 	<data name="BTVCONTENT_TITLE">
 		<value>Inhalte von {0}</value>

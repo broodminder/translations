@@ -718,7 +718,7 @@
 		<value>MàJ micrologiciel sans sync (perdre {0} relevés)</value>
 	</data>
 	<data name="DEVICEDETAIL_FIRMWARE_TITLE">
-		<value>Mettre à jour le microlociciel</value>
+		<value>Mettre à jour le micrologiciel</value>
 	</data>
 	<data name="DEVICEDETAIL_TROUBLESHOOTING_DEBUGLOG">
 		<value>Voir le journal de débogage</value>
@@ -728,6 +728,15 @@
 	</data>
 	<data name="DEVICEDETAIL_TROUBLESHOOTING_CALIBRATE">
 		<value>Calibrer Balance</value>
+	</data>
+	<data name="DEVICEDETAIL_FIRMWARE_FILEUPLOAD">
+		<value>Téléverser un fichier de micrologiciel</value>
+	</data>
+	<data name="FIRMWARE_FILEUPLOAD_WARNING">
+		<value>Le téléversement du micrologiciel est une fonction avancée. Les modifications effectuées ici affecteront le fonctionnement de votre appareil. À faire uniquement sur instruction du support. Procédez avec prudence.</value>
+	</data>
+	<data name="FIRMWARE_FILEUPLOAD_WARNING_TITLE">
+		<value>Avertissement</value>
 	</data>
 	<data name="DEVICEDETAIL_UPLOAD_ERROR">
 		<value>Capteur hors ligne, non mis à jour</value>
@@ -1039,10 +1048,10 @@
 		<value>État de la connexion: </value>
 	</data>
 	<data name="FIRMWARE_PROG">
-		<value>Mise à jour du microlociciel en cours: </value>
+		<value>Mise à jour du micrologiciel en cours: </value>
 	</data>
 	<data name="FIRMWARE_BACK">
-		<value>Mise à jour du microlociciel en cours. Restez ici pour qu'elle soit terminée. Revenir en arrière annule la mise à jour et n'est pas recommandé.</value>
+		<value>Mise à jour du micrologiciel en cours. Restez ici pour qu'elle soit terminée. Revenir en arrière annule la mise à jour et n'est pas recommandé.</value>
 	</data>
 	<data name="FIRMWARE_BACKCANCEL">
 		<value>Annuler la mise à jour?</value>
@@ -1066,7 +1075,7 @@
 		<value>Synchronisation échouée</value>
 	</data>
 	<data name="FIRMWARE_CANCELLED">
-		<value>Mise à jour du microlociciel annulée</value>
+		<value>Mise à jour du micrologiciel annulée</value>
 	</data>
 	<data name="FIRMWARE_CONNECTED">
 		<value>Connecté au capteur</value>
@@ -3668,6 +3677,12 @@
 	</data>
 	<data name="BTVWIFI_CONNECTION_FAILED_RECON">
 		<value>Échec de la connexion wifi, reconnexion à BeeTV</value>
+	</data>
+	<data name="BTVDETAIL_VPN_TITLE">
+		<value>VPN détecté</value>
+	</data>
+	<data name="BTVDETAIL_VPN_MESSAGE">
+		<value>Un VPN est actif sur ce téléphone et bloque la connexion à BeeTV. Mettez votre VPN en pause ou excluez-en cette application (souvent appelé « split tunneling »), puis réessayez.</value>
 	</data>
 	<data name="BTVCONTENT_TITLE">
 		<value>Contenu de {0}</value>

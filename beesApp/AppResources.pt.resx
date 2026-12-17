@@ -108,9 +108,9 @@
 	<data name="COMMON_FALSE">
 		<value>Falso</value>
 	</data>
-	<data name="SCALES_COMBINED">
-		<value>Balanças combinadas</value>
-	</data>
+    <data name="SCALES_COMBINED">
+    	<value>Balanças combinadas</value>
+    </data>
     <data name="SETTINGS_ACCOUNT">
         <value>Conta</value>
     </data>
@@ -728,6 +728,15 @@
     </data>
     <data name="DEVICEDETAIL_TROUBLESHOOTING_CALIBRATE">
         <value>Calibrar Escala</value>
+    </data>
+    <data name="DEVICEDETAIL_FIRMWARE_FILEUPLOAD">
+        <value>Enviar arquivo de firmware</value>
+    </data>
+    <data name="FIRMWARE_FILEUPLOAD_WARNING">
+        <value>O envio de firmware é um recurso avançado. As alterações aqui afetarão o funcionamento do seu dispositivo. Faça isso somente quando instruído pelo suporte. Prossiga com cautela.</value>
+    </data>
+    <data name="FIRMWARE_FILEUPLOAD_WARNING_TITLE">
+        <value>Aviso</value>
     </data>
     <data name="DEVICEDETAIL_UPLOAD_ERROR">
         <value>Dispositivo offline, não enviado</value>
@@ -3668,6 +3677,12 @@
 	</data>
 	<data name="BTVWIFI_CONNECTION_FAILED_RECON">
 		<value>Falha ao conectar ao Wi-Fi, reconectando ao BeeTV</value>
+	</data>
+	<data name="BTVDETAIL_VPN_TITLE">
+		<value>VPN detectada</value>
+	</data>
+	<data name="BTVDETAIL_VPN_MESSAGE">
+		<value>Há uma VPN ativa neste telefone que está bloqueando a conexão com o BeeTV. Pause a VPN ou exclua este aplicativo dela (geralmente chamado de "túnel dividido") e tente novamente.</value>
 	</data>
     <data name="BTVCONTENT_TITLE">
         <value>Conteúdo de {0}</value>

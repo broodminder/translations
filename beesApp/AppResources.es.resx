@@ -729,6 +729,15 @@
 	<data name="DEVICEDETAIL_TROUBLESHOOTING_CALIBRATE">
 		<value>Calibrar balanza</value>
 	</data>
+	<data name="DEVICEDETAIL_FIRMWARE_FILEUPLOAD">
+		<value>Cargar archivo de firmware</value>
+	</data>
+	<data name="FIRMWARE_FILEUPLOAD_WARNING">
+		<value>Cargar firmware es una función avanzada. Los cambios aquí afectarán el funcionamiento de su dispositivo. Hágalo solo cuando se lo indique el soporte técnico. Proceda con precaución.</value>
+	</data>
+	<data name="FIRMWARE_FILEUPLOAD_WARNING_TITLE">
+		<value>Advertencia</value>
+	</data>
 	<data name="DEVICEDETAIL_UPLOAD_ERROR">
 		<value>Sensor Offline, no se pudo cargar</value>
 	</data>
@@ -3668,6 +3677,12 @@
 	</data>
 	<data name="BTVWIFI_CONNECTION_FAILED_RECON">
 		<value>No se pudo conectar al wifi, reconectando a BeeTV</value>
+	</data>
+	<data name="BTVDETAIL_VPN_TITLE">
+		<value>VPN detectada</value>
+	</data>
+	<data name="BTVDETAIL_VPN_MESSAGE">
+		<value>Hay una VPN activa en este teléfono que está bloqueando la conexión con BeeTV. Pause la VPN o excluya esta aplicación de ella (a menudo llamado «túnel dividido») e inténtelo de nuevo.</value>
 	</data>
 	<data name="BTVCONTENT_TITLE">
 		<value>Contenido de {0}</value>

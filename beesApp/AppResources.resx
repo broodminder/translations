@@ -729,6 +729,15 @@
 	<data name="DEVICEDETAIL_TROUBLESHOOTING_CALIBRATE">
 		<value>Calibrate Scale</value>
 	</data>
+	<data name="DEVICEDETAIL_FIRMWARE_FILEUPLOAD">
+		<value>Firmware file upload</value>
+	</data>
+	<data name="FIRMWARE_FILEUPLOAD_WARNING">
+		<value>Uploading firmware is an advanced feature. Changes here will affect how your device operates. Only do when instructed by support. Proceed with caution.</value>
+	</data>
+	<data name="FIRMWARE_FILEUPLOAD_WARNING_TITLE">
+		<value>Warning</value>
+	</data>
 	<data name="DEVICEDETAIL_UPLOAD_ERROR">
 		<value>Device Offline, not uploaded</value>
 	</data>
@@ -935,6 +944,18 @@
 	</data>
 	<data name="DEVICES_TROUBLESHOOTING">
 		<value>Troubleshooting</value>
+	</data>
+	<data name="DEVICES_NFC_PROMPT">
+		<value>Hold your phone near the BroodMinder device</value>
+	</data>
+	<data name="DEVICES_NFC_DISABLED">
+		<value>NFC is turned off. Turn it on in your phone settings and try again.</value>
+	</data>
+	<data name="DEVICES_NFC_EMPTY">
+		<value>This tag doesn't contain a device ID.</value>
+	</data>
+	<data name="DEVICES_NFC_NOTFOUND">
+		<value>Device {0} isn't in your devices list.</value>
 	</data>
 	<data name="DEVICES_T1">
 		<value>Ensure your devices are on and near your phone</value>
@@ -3668,6 +3689,12 @@
 	</data>
 	<data name="BTVWIFI_CONNECTION_FAILED_RECON">
 		<value>Wifi failed to connect, reconnecting to BeeTV</value>
+	</data>
+	<data name="BTVDETAIL_VPN_TITLE">
+		<value>VPN detected</value>
+	</data>
+	<data name="BTVDETAIL_VPN_MESSAGE">
+		<value>A VPN is active on this phone and is blocking the connection to BeeTV. Pause your VPN, or exclude this app from it (often called split tunneling), then try again.</value>
 	</data>
 	<data name="BTVCONTENT_TITLE">
 		<value>{0} Content</value>
